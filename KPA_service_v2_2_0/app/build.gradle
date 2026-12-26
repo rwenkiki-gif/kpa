@@ -1,0 +1,9 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'tn.kpa.service'
+  compileSdk 34
+  defaultConfig { applicationId 'tn.kpa.service'; minSdk 26; targetSdk 34; versionCode 13; versionName '2.2.0' }
+  signingConfigs { debug { storeFile file('beta.keystore'); storePassword 'kpabeta123'; keyAlias 'kpa'; keyPassword 'kpabeta123' } }
+  // ".beta" : يتنصب بجنب النسخة القديمة من غير ما يمس بياناتها
+  buildTypes { debug { applicationIdSuffix '.beta' } }
+}
